@@ -1,1 +1,2 @@
 Hello, smoke test!
+Izmeneniia v GitHab.
